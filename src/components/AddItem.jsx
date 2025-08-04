@@ -1,18 +1,10 @@
-import React, { useState } from 'react';
+import React from 'react';
 
-const AddItem = ({ onAddItem }) => {
-  const [inputValue, setInputValue] = useState('');
-
+const AddItem = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     
-    if (inputValue.trim() === '') {
-      alert('Please enter a valid item');
-      return;
-    }
-
-    onAddItem(inputValue.trim());
-    setInputValue('');
+    console.log('Missing implementation');
   };
 
   return (
@@ -21,8 +13,6 @@ const AddItem = ({ onAddItem }) => {
       <form onSubmit={handleSubmit} className="add-item-form">
         <input
           type="text"
-          value={inputValue}
-          onChange={(e) => setInputValue(e.target.value)}
           placeholder="Enter an item to add..."
           className="item-input"
         />

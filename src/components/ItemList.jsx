@@ -1,7 +1,7 @@
 import React from 'react';
 import ListItem from './ListItem';
 
-const ItemList = ({ items, onRemoveItem }) => {
+const ItemList = ({ items }) => {
   if (items.length === 0) {
     return (
       <div className="item-list">
@@ -19,7 +19,6 @@ const ItemList = ({ items, onRemoveItem }) => {
           <ListItem 
             key={item.id} 
             item={item} 
-            onRemove={onRemoveItem} 
           />
         ))}
       </ul>
